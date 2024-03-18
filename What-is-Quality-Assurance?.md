@@ -1,0 +1,1 @@
+What is QA and how does it differ from testing?
