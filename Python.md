@@ -88,3 +88,6 @@ class Customer:
 card = Card(number="123...", exp_month=1, exp_year=2026)
 user = Customer(name="John", phone="1112223333", card=card)
 ```
+
+# f Strings
+A cool thing I found was f strings. I can pass an ID or other bit of data in a string. In the past I've used `.replace(id, 123)`, but this is much easier to read!
