@@ -91,3 +91,5 @@ user = Customer(name="John", phone="1112223333", card=card)
 
 # f Strings
 A cool thing I found was f strings. I can pass an ID or other bit of data in a string. In the past I've used `.replace(id, 123)`, but this is much easier to read!
+
+There are tons of other uses for this, but for now I'm just going to learn and remember this use.
