@@ -22,6 +22,10 @@ def test_put_object(api_request_context: APIRequestContext) -> None:
 5. The function "Return Type", similar to the type hint, they help with readability, and the IDE can use it for auto complete and error checking. If you set the return type to boolean, and the function returns a string, the IDE will flag the error.
 
 ## Tips I Found to Write Better Functions
+They mainly came from this [YouTube video](https://www.youtube.com/watch?v=yatgY4NpZXE)
+1. Keep the function focused on doing one task; this depends on the level of abstraction; I need to learn more about this
+2. Separate the command from the query. I'm not 100% on this, I need to explore this more
+3. Only fetch or use the information needed. If you have a file with a lot of details, only pull the data you need for the function.
 
 
 # Type Hints
