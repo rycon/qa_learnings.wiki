@@ -9,7 +9,63 @@ Another thing I like about GQL is the variables. You can build out a general str
 Test maintenance is much easier to perform with GQL. This is due to having less endpoints/resolvers due to specifying the data we want to return, so when a new data field is added, the existing tests won't break as that data is omitted. Plus, using variables allows maintenance at the test data level and not at the call level.
 
 # Call Types
-GraphQL calls are split between Queries and Mutations. Queries are used to query (get) data, and mutations will perform some level of data manipulation, such as add, update, etc.
+GraphQL calls are split between Queries, Mutations, and Subscriptions. Queries are used to query (get) data, mutations will perform some level of data manipulation, such as add, update, etc. Subscriptions are "long-lasting" operations where the data can change overtime. 
+
+## Queries
+When you construct a query, you can use several "endpoints" together to custom the data you wish to return. If we use the SpaceX resolver as an example, you can fetch the rocket name from the rocket query, the launch pad name from the launch query, and have only that data in the response. The power here is to mix and match between.
+
+Example 1 - Simple Query
+
+```graphql
+query Film($filmId: ID) {
+  film(id: $filmId) {
+    title
+  }
+}
+"variables":{"filmId":"ZmlsbXM6MQ=="}
+
+Response:
+{
+  "data": {
+    "film": {
+      "title": "A New Hope"
+    }
+  }
+}
+```
+
+Example 2 - Multiple Data points
+```graphql
+query Film($filmId: ID, $personId: ID) {
+  film(id: $filmId) {
+    title
+  }
+  person(id: $personId) {
+    name
+  }
+}
+
+"variables":{"filmId":"ZmlsbXM6MQ==",
+  "personId": "cGVvcGxlOjE"
+}
+
+Response:
+{
+  "data": {
+    "film": {
+      "title": "A New Hope"
+    },
+    "person": {
+      "name": "Luke Skywalker"
+    }
+  }
+}
+```
+
+
+## Mutations
+
+## Subscriptions
 
 # Breaking Updates
 One of the advantages in REST is creating a new version of an endpoint when breaking changes are made. GraphQL doesn't do version. Instead you would flag a field as deprecated. 
