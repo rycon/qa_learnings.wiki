@@ -93,3 +93,24 @@ user = Customer(name="John", phone="1112223333", card=card)
 A cool thing I found was f strings. I can pass an ID or other bit of data in a string. In the past I've used `.replace(id, 123)`, but this is much easier to read!
 
 There are tons of other uses for this, but for now I'm just going to learn and remember this use.
+
+# Python Packages
+Python supports "converting" a directory into a Python package. Some IDE's such as PyCharm, will allow you to create a package from the right click menu, and other IDE's such as VSCode do not.
+
+In either case, what defines the folder as a package is the __init__.py file that is within the folder. This file can be left empty, or it can have code or variables that are initiated when the package is called.
+
+The main benefit to this, it simplifies the import code and allows me to import the folder name only. However, the init file needs to reference the import of the functions or classes I want to allow access to.
+
+It's cool, but I'm not sure if there is much benefit right now for me. Most of my use cases have a few imports. If I was working on a more complex project, with many utils, helpers, and classes, I could see the need for this.
+
+Example __init_.py
+
+```python
+from utils.yaml_parser import load_test_data
+from utils.config_parser import get_endpoint
+```
+
+Example in a .py file
+```python
+import utils
+```
