@@ -105,14 +105,14 @@ The main benefit to this, it simplifies the import code and allows me to import 
 
 It's cool, but I'm not sure if there is much benefit right now for me. Most of my use cases have a few imports. If I was working on a more complex project, with many utils, helpers, and classes, I could see the need for this.
 
-Example __init_.py
+Example `__init__.py`
 
 ```python
 from utils.yaml_parser import load_test_data
 from utils.config_parser import get_endpoint
 ```
 
-Example in a .py file
+Example in a `test.py` file
 ```python
 import utils
 ```
