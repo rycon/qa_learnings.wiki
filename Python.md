@@ -4,7 +4,13 @@ This page will contain the general Python details I've learned.
 To help me better understand the differences between concepts, below are definitions of words I've heard across my career.
 
 ## Classes
-Classes are used to describe objects within Python. A class is a tool used to create data structures that contain information about something. I can use functions to perform operations on the data. 
+Classes are used to describe objects within Python. A class is a tool used to create data structures that contain information about something. I can use functions to perform operations on the data.
+
+A class should have a constructor.
+
+### Constructors
+A constructor is a method that is called when the object is created. There is a type of constructor called the initializer, and looks like this `def __init__(self):`.
+
 
 ## Functions
 Functions are independent pieces of code that can be called from anywhere. Functions are called by name `my_function()`
