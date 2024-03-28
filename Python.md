@@ -116,3 +116,8 @@ Example in a `test.py` file
 ```python
 import utils
 ```
+
+# Naming Conventions
+Typically Python uses underscores and lowercase characters when naming, for example `test_user_login.py`, `def test_user_login():`, etc. 
+
+The one exceptions I've come across is naming classes. Classes follow the Pascal naming convention of `PascalNaming`.
