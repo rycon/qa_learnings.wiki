@@ -2,7 +2,9 @@ This page will contain the general python details I've learned.
 
 # Functions
 
-Functions are reusable code that can be referenced within or across files. When they are referenced across files, you first need to import from the file. If the file is within anothre folder, you need to append the file name with the folder name.
+Functions are reusable code that can be referenced within or across files. When they are referenced across files, you first need to import from the file. If the file is within an external folder, you need to append the file name with the folder name.
+
+One disadvantage I can see against using this is, if I only want to use one function from the package, there could be wasted resources by loading the ones I don't want to use. I have no idea of the impact though.
 
 ```python
 from utils.yaml_parser import load_test_data
