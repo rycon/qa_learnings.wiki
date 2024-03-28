@@ -1,4 +1,21 @@
-This page will contain the general python details I've learned.
+This page will contain the general Python details I've learned.
+
+# Terminology
+To help me better understand the differences between concepts, below are definitions of words I've heard across my career.
+
+## Classes
+Classes are used to describe objects within Python. A class is a tool used to create data structures that contain information about something. I can use functions to perform operations on the data. 
+
+## Functions
+Functions are independent pieces of code that can be called from anywhere. Functions are called by name `my_function()`
+
+## Methods
+Methods are functions that are defined as part of a class. Unlike functions, methods are tied to the class they are a part of, and need an object o class instance to be invoked. Methods require _self_ as the first argument. They are called by dot notation `iri.data`
+
+# Naming Conventions
+Typically Python uses snake case when naming, for example `test_user_login.py`, `def test_user_login():`, etc. 
+
+The one exception I've come across is naming classes. Classes follow the Pascal naming convention of `LoginPage`. 
 
 # Functions
 
@@ -116,8 +133,3 @@ Example in a `test.py` file
 ```python
 import utils
 ```
-
-# Naming Conventions
-Typically Python uses snake case when naming, for example `test_user_login.py`, `def test_user_login():`, etc. 
-
-The one exception I've come across is naming classes. Classes follow the Pascal naming convention of `LoginPage`.
