@@ -11,6 +11,13 @@ A class should have a constructor.
 ### Constructors
 A constructor is a method that is called when the object is created. There is a type of constructor called the initializer, and looks like this `def __init__(self):`.
 
+Within the above construtor, you can define variables to be used, For example, I can create a LoginPage class, and have the PlqyWright locators added as variables to be used. 
+
+Example: 
+```python
+self._username = page.locator("[data-test=\"username\"]")
+```
+In the above the example, the underscore is used to make the variable private to the class. It cannot be referenced by code oustide the class.py file. This is called encapsulation, and is a concept in Object-Oriented Programming. The variable should only be used by getters and setters within the class. The `_username` value will never be updated by the code, it's always constant.
 
 ## Functions
 Functions are independent pieces of code that can be called from anywhere. Functions are called by name `my_function()`
