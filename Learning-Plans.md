@@ -1,3 +1,4 @@
+# SQL
 A lot of the posting's I'm seeing today are SQL heavy. The best I can do right now is look at a query and adapt it to do something similar. I need to learn the basics and practice, so that I can understand how a query is built, and what's happening once executed.
 
 I really like testing data and databases, and if I want to get work that does this, I need to get these skills. I'm also interested in doing more ETL.
