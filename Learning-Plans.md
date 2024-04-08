@@ -79,6 +79,8 @@ Resources:
 
 [DataCamp - SQL for Data Science](https://www.datacamp.com/tracks/associate-data-analyst-in-sql)
 
+[DataWars](https://www.datawars.io/)
+
 Topics to Cover:
 * Aggregate functions for data analysis
 * SQL for data cleaning
