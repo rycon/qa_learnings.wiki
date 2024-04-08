@@ -13,6 +13,8 @@ Resources:
 
 [SQLZoo](https://sqlzoo.net/): To practice SQL queries interactively.
 
+[SQLZoo Profile](https://sqlzoo.net/progress/773599139929)
+
 Topics to Cover:
 * SQL syntax
 * SELECT statements
