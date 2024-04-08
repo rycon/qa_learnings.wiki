@@ -23,11 +23,11 @@ The query starts by stating which columns will be returned from the `borer_shift
 ### Joining
 The query uses the JOIN clause to connect related tables. This is needed to display the full dataset for the shift advances, as the data is across multiple tables.
 
-The first JOIN links the borer_shift_advance table (aliased as bsa), with the borer_shift_production table (aliased as bsp). The join is done by matching the borer_shift_production_id field found on the bsa table with the id value found on the bsp table.
+The first JOIN links the `borer_shift_advance table` (aliased as bsa), with the `borer_shift_production table` (aliased as bsp). The join is done by matching the `borer_shift_production_id` field found on the `bsa` table with the `id` value found on the `bsp` table.
 
-The second JOIN connects the borer_shift_production table (aliased as bsp), with the borer_shift table (aliased as bs). The join is made by matching the borer_shift_id field found in the bsp table with the id value found in the bs table.
+The second JOIN connects the `borer_shift_production` table (aliased as bsp), with the `borer_shift` table (aliased as bs). The join is made by matching the `borer_shift_id` field found in the `bsp` table with the `id` value found in the `bs` table.
 
-The third JOIN connects the borer_shift table (aliased as bs), with the shift table (aliased as s). The join is completed by matching the shift_id found in the bs table with the id in the s table.
+The third JOIN connects the `borer_shift` table (aliased as bs), with the `shift` table (aliased as s). The join is completed by matching the `shift_id` found in the `bs` table with the `id` in the `s` table.
 
 ### Filtering Results
 The WHERE clause is used to narrow the data returned in the query. In this example, we only want records that have the set `site_id`.
