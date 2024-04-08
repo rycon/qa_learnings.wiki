@@ -33,7 +33,7 @@ Practice:
 * Work on SQLZoo’s more advanced problems.
 * Experiment with joins using sample databases.
 
-Week 3: Database Design and Normalization
+## Week 3: Database Design and Normalization
 
 **Objective**: Learn the principles of database design and normalization.
 Resources:
@@ -46,7 +46,7 @@ Practice:
 * Design a simple database schema for a mock project.
 * Implement the schema in a SQL database tool.
 
-Week 4: Advanced SQL Queries and Performance Tuning
+## Week 4: Advanced SQL Queries and Performance Tuning
 **Objective**: Learn to write advanced SQL queries and basics of performance tuning.
 Resources:
 [Use The Index, Luke](https://use-the-index-luke.com/): For understanding indexing and performance.
@@ -58,8 +58,7 @@ Practice:
 * Analyze query performance and experiment with indexes.
 * Solve complex problems on SQLZoo or HackerRank.
 
-Week 5: SQL for Data Analysis
-
+## Week 5: SQL for Data Analysis
 **Objective**: Understand how to use SQL for data analysis tasks.
 Resources:
 [DataCamp - SQL for Data Science](https://www.datacamp.com/tracks/associate-data-analyst-in-sql)
