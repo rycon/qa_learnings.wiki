@@ -70,7 +70,7 @@ Practice:
 * Complete DataCamp exercises.
 * Analyze a dataset from your work or a public dataset.
 
-Continuous Learning:
+## Continuous Learning:
 * Practice Regularly: Use platforms like LeetCode, HackerRank, or Codewars to keep your skills sharp.
 * Projects: Apply your skills to real-world problems or personal projects.
 * Stay Updated: SQL standards and database technologies evolve, so join forums or follow blogs related to SQL and database management.
