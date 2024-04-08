@@ -7,24 +7,34 @@ I really like testing data and databases, and if I want to get work that does th
 ## Week 1: SQL Basics
 
 **Objective**: Understand SQL syntax and basic commands.
+
 Resources:
+
 [W3Schools SQL Tutorial](https://www.w3schools.com/sql/default.asp)
+
 [SQLZoo](https://sqlzoo.net/): To practice SQL queries interactively.
+
 Topics to Cover:
 * SQL syntax
 * SELECT statements
 * WHERE clause
 * SQL functions (COUNT, SUM, AVG, MIN, MAX)
 * ORDER BY clause
+
 Practice:
 * Complete basic exercises on SQLZoo.
 * Try modifying queries to change outputs.
 
 ## Week 2: Advanced Selection and Joins
+
 **Objective**: Master complex queries and understand how to join tables.
+
 Resources:
+
 [Mode's SQL Tutorial - Joins](https://mode.com/sql-tutorial/sql-joins)
+
 [Mode's SQL Tutorial - subqueries](https://mode.com/sql-tutorial/sql-sub-queries)
+
 Topics to Cover:
 * INNER JOIN, LEFT JOIN, RIGHT JOIN, FULL OUTER JOIN
 * Subqueries
@@ -47,10 +57,14 @@ Practice:
 * Implement the schema in a SQL database tool.
 
 ## Week 4: Advanced SQL Queries and Performance Tuning
+
 **Objective**: Learn to write advanced SQL queries and basics of performance tuning.
+
 Resources:
+
 [Use The Index, Luke](https://use-the-index-luke.com/): For understanding indexing and performance.
-* Topics to Cover:
+
+Topics to Cover:
 * Complex JOINs and subqueries
 * Window functions
 * Indexes and performance tuning
@@ -59,9 +73,13 @@ Practice:
 * Solve complex problems on SQLZoo or HackerRank.
 
 ## Week 5: SQL for Data Analysis
+
 **Objective**: Understand how to use SQL for data analysis tasks.
+
 Resources:
+
 [DataCamp - SQL for Data Science](https://www.datacamp.com/tracks/associate-data-analyst-in-sql)
+
 Topics to Cover:
 * Aggregate functions for data analysis
 * SQL for data cleaning
