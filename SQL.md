@@ -3,6 +3,7 @@ A lot of the posting's I'm seeing today are SQL heavy. The best I can do right n
 I really like testing data and databases, and if I want to get work that does this, I need to get these skills. I'm also interested in doing more ETL.
 
 # Learning Plan
+
 ## Week 1: SQL Basics
 
     **Objective**: Understand SQL syntax and basic commands.
