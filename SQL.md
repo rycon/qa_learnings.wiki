@@ -2,6 +2,8 @@ This page contains all that I've learned about SQL.
 
 # Random notes
 * select distinct will only return 1 record, this is useful if the data has multiple of the same value. This can be useful when getting the count of something, like the count of countries in the table, etc.
+* ORDER BY sorts by ascending by default. You can also use multiple options for sorting, `ORDER BY Country ASC, CustomerName DESC;`. This will sort by Country, and then by CustomerName.
+* 
 
 # Breakdown Queries
 Below is me breaking down queries I've used in at past companies. This is to help me understand what they've done. I didn't bother doing this for simple selects with and without where statements. 
