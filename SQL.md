@@ -8,7 +8,7 @@ I really like testing data and databases, and if I want to get work that does th
 
 **Objective**: Understand SQL syntax and basic commands.
 Resources:
-[W3Schools SQL Tutorial](https://www.w3schools.com/sql/default.asp): For interactive examples.
+[W3Schools SQL Tutorial](https://www.w3schools.com/sql/default.asp)
 [SQLZoo](https://sqlzoo.net/): To practice SQL queries interactively.
 Topics to Cover:
 * SQL syntax
